@@ -1,0 +1,16 @@
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\bin\Debug\net10.0\assignment_4_OOP.exe
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\bin\Debug\net10.0\assignment_4_OOP.deps.json
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\bin\Debug\net10.0\assignment_4_OOP.runtimeconfig.json
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\bin\Debug\net10.0\assignment_4_OOP.dll
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\bin\Debug\net10.0\assignment_4_OOP.pdb
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\obj\Debug\net10.0\assignment_4_OOP.GeneratedMSBuildEditorConfig.editorconfig
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\obj\Debug\net10.0\assignment_4_OOP.AssemblyInfoInputs.cache
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\obj\Debug\net10.0\assignment_4_OOP.AssemblyInfo.cs
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\obj\Debug\net10.0\assignment_4_OOP.csproj.CoreCompileInputs.cache
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\obj\Debug\net10.0\assignment_4_OOP.dll
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\obj\Debug\net10.0\refint\assignment_4_OOP.dll
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\obj\Debug\net10.0\assignment_4_OOP.pdb
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\obj\Debug\net10.0\assignment_4_OOP.genruntimeconfig.cache
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\obj\Debug\net10.0\ref\assignment_4_OOP.dll
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\obj\Debug\net10.0\assignme.9E058551.Up2Date
+D:\courses\route course back-end.Net\assignments\assignment_OOP\assignment_4_OOP\assignment_4_OOPsolution\assignment_4_OOP\bin\Debug\net10.0\assignment_4_OOP.runtimeconfig.dev.json
